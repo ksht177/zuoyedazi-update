@@ -1,18 +1,18 @@
 {
-  "versionCode": 26,
-  "versionName": "1.6.6",
-  "notes": "Ciallo～(∠・ω< )⌒☆\n本次更新修复并优化了多处功能",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.6.apk?v=26a",
+  "versionCode": 27,
+  "versionName": "1.6.7",
+  "notes": "本次更新压缩了包体",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.7.apk?v=27a",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.6.apk?v=26a",
-    "https://ghfast.top/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.6.apk?v=26a",
-    "https://cdn.jsdelivr.net/gh/ksht177/zuoyedazi-update@main/zuoyedazi-v1.6.6.apk?v=26a",
-    "https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.6.apk?v=26a"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.7.apk?v=27a",
+    "https://ghfast.top/https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.7.apk?v=27a",
+    "https://cdn.jsdelivr.net/gh/ksht177/zuoyedazi-update@main/zuoyedazi-v1.6.7.apk?v=27a",
+    "https://raw.githubusercontent.com/ksht177/zuoyedazi-update/main/zuoyedazi-v1.6.7.apk?v=27a"
   ],
   "sig": {
     "alg": "RS256",
-    "hash": "18c90dac296699132b011a3305fd2c52c4df01e149dad5f0b20d96504eb6141a",
-    "value": "FpQuk/QjrXuL2p8ERPkqhhAMpCpJB/7Zc9fRrR49HbT5kMLfs6eCTTjPDKa7AiIcWadG2nfdgbIMYtCdq5G9UhE0wgJ3Rmq8m8J5Son8cMWXQRFdZkIIWBXvo7yxtAkLxRBGKD11vPh1r1UFb4Xulj7CmC0Q2WbWAfrwGtVjr+JWUT+9A0++490dwpu8mtaQlmGNMTKNFc2C+vj1+ZqzCJdAPjBMIc7PUjCyt0Z/LM51LtQiKM6LUSLkXddA/3J6PjQYxDSQ5LZkr0l2aowrT7LkGS/juLsnfybcSWLH9xnmE5FINZe6X8SRzJokp0xiXq3FZWj9T2ZGl+CCXTDYDw==",
-    "ts": 1791343702000
+    "hash": "008705cbc6b66097922f39afc9f503eb82386a760b0cb0b4fab03d3e8fe28678",
+    "value": "ui/qs3q965JO3qXkJgOVbHZWiUxPkC4lE3Dcy3G2JT7mgx6b/SLjYjARA9vBOlCUBvZjDN055CZAE5mlaqV3u7NOQbrhetCTVJzeLR8m/I4wqRNTY0MHVL3CWik+71pkjN//OnMXCSjdP2+xQFlJEtXIZ+xihIm+pkDbAggcSxo+ytHyaG4Kecg9NXaee6O6EHDSesbQCVv80x/+z+gyrATwNBJcyf/MPboMHzpL0c4hmHt6YQlO/Hz7R00I1SRWtFfmJKbabEIQUXRphoX4m8K5Fu11nS5kOOPvJI6PNAEM7PCae/UPdkCgobgj2hRvjReZTqum7uW1xeWQlkjaqQ==",
+    "ts": 1798692238947
   }
 }
